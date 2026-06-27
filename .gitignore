@@ -1,0 +1,30 @@
+# Virtual muhit (Sizda .venv papkasi bor)
+.venv/
+env/
+venv/
+venv/
+ENV/
+
+# Python kompilyatsiya qilingan fayllar
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ma'lumotlar bazasi (Bazada doimiy o'zgarish bo'lgani uchun Git'ga qo'shmagan ma'qul)
+*.db
+*.sqlite
+*.sqlite3
+
+# Maxfiy ma'lumotlar (API kalitlar, tokenlar)
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# IDE sozlamalari
+.vscode/
+.idea/
+.DS_Store
+
+# Log fayllar
+*.log
